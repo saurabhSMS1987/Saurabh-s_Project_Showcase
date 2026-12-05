@@ -271,33 +271,13 @@ Power BI connects to the **Gold layer** tables via **Databricks SQL Warehouse** 
 
 ### 💡 **Key Insights from the Dashboard**
 
-**📒 Journal entry risk**
-- All **5,737** FY2026 journal entries were scored. **50 (0.9%)** are HIGH risk, 30 MEDIUM and 130 LOW.
-- HIGH-risk entries sit mainly in the operating entities: **Permian Upstream (14)**, **Midstream (13)** and **Anadarko Upstream (13)**, then Chemicals (9) and Holdings (1).
-- **Every entry made by senior management scored HIGH**: the CFO's 16 entries, the CEO's 8 and the VP Finance's 8. This is the strongest signal of possible management override and the first area for fieldwork.
-
-**💰 Revenue**
-- Booked upstream revenue was **$136.92M** against **$136.60M** recomputed from volumes, prices and deductions. That is a net overstatement of **$313K (0.23%)**, concentrated in **oil** (Anadarko $219K, Permian $94K).
-- **12 well-months** failed the revenue recomputation and **6** had sales volumes that did not agree with production. All realized prices were within the expected range of the WTI and Henry Hub benchmarks.
-- Monthly revenue fell from **$14.0M in January to $8.8M in October** before recovering to $10.4M in December. That trend helps set expectations for analytical procedures.
-- **21 revenue-to-GL breaks** trace back to the same manual top-side revenue entries flagged by journal entry testing.
-
-**🛢️ DD&A, reserves and impairment**
-- The **Red Mesa** pool's DD&A is booked **8.8% below** the units-of-production recomputation (about **$1.2M** understated). Every other pool is within ±0.7%.
-- **Sandhill** shows an **impairment indicator**: its carrying value of **$112.5M** exceeds its undiscounted future net cash flows of **$51.1M**, so an ASC 360 impairment test is needed.
-
-**📑 Payables**
-- **59 invoices ($5.29M)** were for services received in 2026 but recorded in 2027. These are potential **unrecorded liabilities**, led by Permian Upstream (28 invoices, $2.94M) and Anadarko Upstream (19 invoices, $1.51M).
-- **25 invoices** were billed above the value received ($272K over-billed), and **6 duplicate payments** ($112K) were made on re-keyed invoice numbers.
-- **5 vendors** had their bank accounts changed within 30 days before payments totalling **$3.1M**, two of them changed by the CFO. Two vendor records share a tax ID and bank account.
-
-**📈 Hedges and ARO**
-- **18 derivative positions** differ from independent values, and all of them come from just **two trades** (16 open months and 2 settlements). That pattern points to a stale or wrong forward curve in the client's system rather than random errors.
-- **3 of 53** asset retirement obligations have accretion errors.
-
-**✅ Data completeness**
-- **55 of 58** files were accepted. One production file was short by a row, the AP invoice file's control total was $18,500 off, and the bank confirmations arrived a week late.
-- Reconciliations found a **$48,250** bank reconciling item (Midstream), a **$3,400** JIB subledger gap (Anadarko), and a **$12,500** gap where the trial balance does not roll forward (Midstream).
+- 📒 **Journal entries:** 50 of 5,737 entries (0.9%) are high risk, including **every entry made by the CFO, CEO and VP Finance**.
+- 💰 **Revenue:** booked revenue is **$313K (0.23%) above** the recomputed amount, mostly in oil.
+- 🛢️ **DD&A:** Red Mesa's DD&A is **understated by 8.8% (about $1.2M)**.
+- ⚠️ **Impairment:** Sandhill's **$112.5M carrying value** exceeds its $51.1M of undiscounted cash flows.
+- 📑 **Payables:** **$5.29M** of potential unrecorded liabilities, plus **6 duplicate payments**.
+- 📈 **Hedges:** all 18 valuation differences come from **just two trades**.
+- ✅ **Completeness:** **55 of 58** files were accepted, and 3 need client follow-up.
 
 ---
 
