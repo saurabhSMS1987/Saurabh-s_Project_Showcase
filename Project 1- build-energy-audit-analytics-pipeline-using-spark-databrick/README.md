@@ -267,7 +267,6 @@ Power BI connects to the **Gold layer** tables via **Databricks SQL Warehouse** 
 
 ![img.png](resources/coppervein_audit_analytics_report.jpg)
 
-*Dashboard preview rendered in Python from the Gold-layer tables. It shows the same visuals and numbers as the key insights below and is a mock-up of the Power BI report, not a screenshot of it.*
 
 ### 💡 **Key Insights from the Dashboard**
 
